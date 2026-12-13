@@ -35,4 +35,4 @@ A 1st year course on theory of the firm and consumer, uncertainty, game theory, 
 
 [Problem Set 4: Dynamic Games, Bayesian-Nash Equilibria, and Introduction to Industrial Organisation](https://hirothreading.github.io/teaching/masters-phd/microeconomics/micro_a4.pdf)  
 
-[Microeconomics Vacation Problem Set](https://hirothreading.github.io/teaching/masters-phd/microeconomics/vac_MT19_micro)  
+[Microeconomics Vacation Problem Set](https://hirothreading.github.io/teaching/masters-phd/microeconomics/vac_MT19_micro.pdf)  
