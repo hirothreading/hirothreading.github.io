@@ -84,7 +84,8 @@ An introduction to intertemporal optimisation, OLG models, growth, RBC models, t
 
 [Dynamic Optimisation](https://hirothreading.github.io/teaching/masters-phd/macroeconomics/DP_MT1.pdf)
 
-[Macroeconomics Course Notes](https://hirothreading.github.io/teaching/masters-phd/macroeconomics/macro_notes.pdf) 
+[Macroeconomics Course Notes](https://hirothreading.github.io/teaching/masters-phd/macroeconomics/macro_notes.pdf)  
+
 Note: These notes are deprecated. I recommend the [Macroeconomics Textbook](https://hirothreading.github.io/teaching/masters-phd/macroeconomics/macro_book.pdf) above.
   
 
