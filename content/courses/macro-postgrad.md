@@ -23,7 +23,9 @@ disableAnchoredHeadings: false
 
 [Macroeconomics](https://hirothreading.github.io/teaching/masters-phd/macroeconomics/macro_book.pdf)
 
-An updated version of my personal lectures notes for postgraduate macroeconomics. Some sections will be cut, some will be added, and I am trying to rewrite the notes to clean up typos and make the notation more consistent with textbooks and seminal papers. The original set of notes can be found below under the University of Oxford section.
+[Appendix GitHub repo for data and codes](https://github.com/hirothreading/phd-macro-book-appendix/tree/main)
+
+A macroeconomics textbook aimed for first-year postgraduate students, originally based on the lectures I took as an MPhil Economics student at the University of Oxford in 2019-2021. I have since expanded them covering a range of topics in business cycle theory, monetary economics, and macro-finance. Feedback and comments are always welcome. The original set of notes can be found below under the University of Oxford section.
 
 ---
 
@@ -82,9 +84,10 @@ An introduction to intertemporal optimisation, OLG models, growth, RBC models, t
 
 [Dynamic Optimisation](https://hirothreading.github.io/teaching/masters-phd/macroeconomics/DP_MT1.pdf)
 
-[Macroeconomics Course Notes](https://hirothreading.github.io/teaching/masters-phd/macroeconomics/macro_notes.pdf)  
+[Macroeconomics Course Notes](https://hirothreading.github.io/teaching/masters-phd/macroeconomics/macro_notes.pdf) 
+Note: These notes are deprecated. I recommend the [Macroeconomics Textbook](https://hirothreading.github.io/teaching/masters-phd/macroeconomics/macro_book.pdf) above.
   
-<!---
+
 #### Problem Sets
 
 [Problem Set 1: Introduction to Neoclassical Growth Models](https://hirothreading.github.io/teaching/masters-phd/macroeconomics/macro_a1.pdf)  
@@ -94,7 +97,7 @@ An introduction to intertemporal optimisation, OLG models, growth, RBC models, t
 [Problem Set 3: RBC Model Smörgåsbord and Labour Markets](https://hirothreading.github.io/teaching/masters-phd/macroeconomics/macro_a3.pdf)  
 
 [Macroeconomics Vacation Problem Set](https://hirothreading.github.io/teaching/masters-phd/macroeconomics/vac_MT19_macro.pdf)
---->
+
 
 ### Advanced Macroeconomics (MPhil Economics)
 
