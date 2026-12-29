@@ -19,9 +19,9 @@ disableAnchoredHeadings: false
 
 ---
 
-## Notes on Macroeconomics
+## The Macroeconomics Textbook
 
-[Macroeconomics `*`*in progress*`*`](https://hirothreading.github.io/teaching/masters-phd/macroeconomics/macro_notes_2.pdf)
+[Macroeconomics](https://hirothreading.github.io/teaching/masters-phd/macroeconomics/macro_book.pdf)
 
 An updated version of my personal lectures notes for postgraduate macroeconomics. Some sections will be cut, some will be added, and I am trying to rewrite the notes to clean up typos and make the notation more consistent with textbooks and seminal papers. The original set of notes can be found below under the University of Oxford section.
 
